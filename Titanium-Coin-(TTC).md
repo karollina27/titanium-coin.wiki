@@ -1,0 +1,1 @@
+Titannium Coin(TTC) coin of the new generation created on the basis of nano technology of the 21st century
